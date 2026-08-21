@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090a0f" />
+  <title>SPANKRANK JAPAN — 人気ランキング</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="SPANKRANK JAPAN home"><span class="brand-mark">/</span>SPANK<span>RANK</span><small>JP</small></a>
+    <nav><a class="active" href="#ranking">RANKING</a><a href="#genres">GENRES</a><a href="#about">ABOUT</a></nav>
+    <div class="header-actions"><button class="icon-btn" aria-label="検索" id="searchToggle">⌕</button><button class="menu-btn" aria-label="メニュー"><i></i><i></i></button></div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow"><span class="live-dot"></span> DAILY CURATED INDEX / 2026.08.21</p><h1>今、見られている<br /><em>コンテンツ。</em></h1><p class="intro">日本のトレンドを、シンプルに。<br />人気動画をデータで可視化する非公式ランキング。</p></div>
+      <div class="hero-orbit" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit-core">JP<br /><strong>01</strong></div><span class="orbital-note">TREND<br />SIGNAL</span></div>
+    </section>
+
+    <section class="ranking-section" id="ranking">
+      <div class="section-head"><div><p class="eyebrow">01 / RANKING</p><h2>デイリーランキング</h2></div><div class="range-tabs" role="tablist"><button class="selected" data-range="daily">DAILY</button><button data-range="weekly">WEEKLY</button><button data-range="monthly">MONTHLY</button></div></div>
+      <div class="filter-row"><div class="search-wrap" id="searchWrap"><span>⌕</span><input id="searchInput" type="search" placeholder="タイトル・タグを検索" /></div><div class="select-group"><label for="genreSelect">FILTER</label><select id="genreSelect"><option value="all">すべてのジャンル</option><option value="trend">トレンド</option><option value="new">新着</option><option value="long">ロング</option></select></div></div>
+      <div class="ranking-list" id="rankingList"></div>
+      <div class="list-footer"><span id="resultCount">06 ITEMS / UPDATED 09:00 JST</span><button class="outline-btn" id="loadMore">さらに読み込む <span>↗</span></button></div>
+    </section>
+
+    <section class="genres" id="genres"><div class="section-head"><div><p class="eyebrow">02 / EXPLORE</p><h2>ジャンルから探す</h2></div><span class="section-index">06 CATEGORIES</span></div><div class="genre-grid"><button data-genre="all">ALL <span>すべて</span></button><button data-genre="trend">TREND <span>トレンド</span></button><button data-genre="new">NEW <span>新着</span></button><button data-genre="long">LONG PLAY <span>ロング</span></button><button data-genre="jp">JAPANESE <span>日本語</span></button><button data-genre="4k">4K / HD <span>高画質</span></button></div></section>
+
+    <section class="about" id="about"><p class="eyebrow">03 / ABOUT THE INDEX</p><div><h2>見つけるための<br /><em>小さな羅針盤。</em></h2><p>SPANKRANK JAPANは、公開情報をもとにした非公式のトレンドインデックスです。毎日更新されるランキングから、次に見るものを見つけてください。</p></div></section>
+  </main>
+  <footer><a class="brand" href="#top"><span class="brand-mark">/</span>SPANK<span>RANK</span><small>JP</small></a><span>18+ / UNOFFICIAL INDEX</span><span>© 2026 SPANKRANK JAPAN</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
